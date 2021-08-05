@@ -7,3 +7,6 @@ mi image
 ![](https://user-images.githubusercontent.com/67793785/128342397-9f7728ed-c1c9-4bf3-9802-e0a798b178fa.JPG)
 mi docker-compose
 ![](https://user-images.githubusercontent.com/67793785/128345310-0b094e30-cdd6-4e07-b5b1-e17b3214f58e.JPG)
+contenedores
+![](https://user-images.githubusercontent.com/67793785/128347261-5e93cc80-2711-4e0f-9bad-e4600c31d267.JPG)
+
