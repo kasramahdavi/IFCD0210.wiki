@@ -3,4 +3,5 @@
 # mi vitual box config
 ![](https://user-images.githubusercontent.com/67793785/128340173-c7b30152-a4cb-4873-8d68-a3387e93dc0d.JPG)
 mi image
-![](https://user-images.githubusercontent.com/67793785/128341479-050c7fb6-5922-4854-9161-9bee1d61123b.JPG)
+![logs](https://user-images.githubusercontent.com/67793785/128342394-5e309d9f-51a1-4418-ac87-03077cd63764.JPG)
+![](https://user-images.githubusercontent.com/67793785/128342397-9f7728ed-c1c9-4bf3-9802-e0a798b178fa.JPG)
